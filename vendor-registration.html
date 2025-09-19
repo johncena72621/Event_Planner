@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendors Registration</title>
+    <link rel="stylesheet" href="vendor-registration.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="registration-container">
+        <form action="#">
+            <h1>Vendors Registration</h1>
+
+            <div class="input-box">
+                <i class="fas fa-store"></i>
+                <input type="text" placeholder="Business / Shop Name" required>
+            </div>
+
+            <div class="input-row">
+                <div class="input-box half-width">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="First Name" required>
+                </div>
+                <div class="input-box half-width">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Last Name" required>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-envelope"></i>
+                <input type="email" placeholder="Business Email" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-phone"></i>
+                <input type="tel" placeholder="+91 9876543210" required>
+            </div>
+
+            <div class="otp-container">
+                <label>Enter the OTP</label>
+                <div class="otp-inputs">
+                    <input type="text" maxlength="1" required>
+                    <input type="text" maxlength="1" required>
+                    <input type="text" maxlength="1" required>
+                    <input type="text" maxlength="1" required>
+                    <input type="text" maxlength="1" required>
+                    <input type="text" maxlength="1" required>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-briefcase"></i>
+                <select required>
+                    <option value="" disabled selected>Business Category</option>
+                    <option value="fashion">Fashion</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="food">Food & Beverage</option>
+                    <option value="services">Services</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-map-marker-alt"></i>
+                 <select required>
+                    <option value="" disabled selected>Select Your City</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="bangalore">Bangalore</option>
+                    <option value="chennai">Chennai</option>
+                </select>
+            </div>
+
+            <div class="input-row">
+                <div class="input-box half-width">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="input-box half-width">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Confirm password" required>
+                </div>
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">I agree to the <a href="#">Terms of Services</a> and <a href="#">Privacy policy</a></label>
+            </div>
+
+            <button type="submit" class="btn">Create account</button>
+
+            <div class="login-link">
+                <p>Already have an account? <a href="#">Sign in</a></p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

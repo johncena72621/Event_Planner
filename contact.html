@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Planner - Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header>
+            <nav>
+                <div class="logo">
+                    <i class="fa-solid fa-calendar-heart"></i>
+                    <span>Event planner</span>
+                </div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About us</a></li>
+                    <li><a href="#" class="active">Contact us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+                <div class="header-buttons">
+                    <a href="login.html" class="login-btn">Login</a>
+                    <a href="vendor-registration.html" class="signup-btn">Sign Up</a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="content-container">
+            <div class="main-title">
+                <h1>Get in Touch</h1>
+                <p>Have questions? Need help? We're here to assist you with anything related to event planning.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                            <span>Mon-Fri 9AM-8PM, Sat-Sun 10AM-6PM</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>support@eventplanner.com</p>
+                            <span>We'll respond within 24 hours.</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Office</h4>
+                            <p>123 Business Park, Andheri East<br>Mumbai, Maharashtra 400069</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Monday - Friday: 9:00 AM - 8:00 PM</p>
+                            <p>Saturday - Sunday: 10:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="immediate-help">
+                        <h4>Need Immediate Help?</h4>
+                        <div class="help-buttons">
+                            <a href="#" class="help-btn">Customer Support <span class="chat-now">Chat Now</span></a>
+                            <a href="#" class="help-btn whatsapp">WhatsApp Support <span>Message</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                     <h3>Send us a Message</h3>
+                     <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+                     <form action="#">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="full-name">Full Name *</label>
+                                <input type="text" id="full-name" placeholder="Your full name" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" placeholder="you@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                             <div class="input-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="+91 98765 43210">
+                            </div>
+                            <div class="input-group">
+                                <label for="category">Category</label>
+                                <select id="category">
+                                    <option>Select category</option>
+                                    <option>General Inquiry</option>
+                                    <option>Vendor Support</option>
+                                    <option>Booking Help</option>
+                                    <option>Feedback</option>
+                                </select>
+                            </div>
+                        </div>
+                         <div class="input-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" placeholder="Brief subject of your message" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" rows="5" placeholder="Please describe your inquiry in detail..." required></textarea>
+                        </div>
+                        <button type="submit" class="send-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                     </form>
+                </div>
+            </div>
+
+             <div class="how-can-we-help">
+                <h2>How Can We Help You?</h2>
+                <p>Choose the category that best describes your inquiry</p>
+                <div class="help-options-grid">
+                    <div class="help-option-card">
+                        <div class="icon-wrapper customer-support">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4>Customer Support</h4>
+                        <p>Need help with booking, payments, or have questions about our services?</p>
+                        <a href="#">Get Customer Help <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                     <div class="help-option-card">
+                        <div class="icon-wrapper vendor-support">
+                             <i class="fas fa-store"></i>
+                        </div>
+                        <h4>Vendor Support</h4>
+                        <p>Questions about joining as a vendor, managing your profile, or growing your business?</p>
+                        <a href="#">Get Vendor Help <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                     <div class="help-option-card">
+                        <div class="icon-wrapper general-inquiry">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <h4>General Inquiry</h4>
+                        <p>Have other questions, feedback, or want to learn more about EventPlanner?</p>
+                        <a href="#">Ask a Question <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+         <footer>
+            <p class="stay-tuned">For latest update stay tune to...</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <a href="#" class="vendors-login-btn"><i class="fa-solid fa-right-to-bracket"></i> Vendors login</a>
+        </footer>
+    </div>
+</body>
+</html>
