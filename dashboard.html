@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Planner - Vendor Dashboard</title>
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="dashboard.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-calendar-heart"></i>
+                <span>Event planner</span>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Profile setting</a></li>
+                    <li><a href="#"><i class="fas fa-chart-bar"></i> Stats</a></li>
+                    <li><a href="#"><i class="fas fa-star"></i> Reviews</a></li>
+                </ul>
+            </nav>
+            <div class="logout-link">
+                <a href="login.html "><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <h2>Vendors Dashboard</h2>
+            </header>
+
+            <section class="welcome-section">
+                <h1>Welcome, Royal Wedding Planners</h1>
+            </section>
+
+            <!-- Statistics Cards -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h2>125</h2>
+                    <p>Profile Views</p>
+                </div>
+                <div class="stat-card">
+                    <h2>75</h2>
+                    <p>User Clicks</p>
+                </div>
+                <div class="stat-card">
+                    <h2>4.5</h2>
+                    <p>Average Rating</p>
+                </div>
+                <div class="stat-card">
+                    <h2>34</h2>
+                    <p>Total Reviews</p>
+                </div>
+            </section>
+
+            <!-- Main Content Area (Reviews & Settings) -->
+            <section class="content-grid">
+                <div class="content-card" id="reviews">
+                    <h3>Recent Reviews</h3>
+                    <div class="review-item">
+                        <i class="fas fa-user-circle"></i>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-item">
+                        <i class="fas fa-user-circle"></i>
+                        <div class="review-stars">
+                             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                    </div>
+                     <div class="review-item">
+                        <i class="fas fa-user-circle"></i>
+                        <div class="review-stars">
+                             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-card" id="settings">
+                    <h3>Profile Settings</h3>
+                    <form class="settings-form">
+                        <label for="business-name">Business Name</label>
+                        <input type="text" id="business-name" value="Royal Wedding Planners">
+
+                        <label for="service-type">Service Type</label>
+                        <select id="service-type">
+                            <option>Wedding Planner</option>
+                            <option>Photographer</option>
+                            <option>Catering</option>
+                        </select>
+
+                        <label for="price-range">Price Range</label>
+                        <input type="text" id="price-range" placeholder="e.g., $2,000 - $5,000">
+                        
+                        <label for="contact-info">Contact Info</label>
+                        <input type="text" id="contact-info" placeholder="Update your contact details">
+
+                        <button type="submit" class="save-btn">Saved Changes</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
